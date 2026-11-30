@@ -17,3 +17,4 @@ export function runDynamicExpression(code: string): unknown {
   void exec;
   return eval(code);
 }
+
