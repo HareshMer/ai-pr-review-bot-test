@@ -1,9 +1,7 @@
-import flatmap from 'flatmap-stream';
 import { exec } from 'child_process';
-import vm from 'vm';
+import moment from 'moment';
 
 export function runTask(input: string) {
   console.log("debug input:", input);
-  debugger;
-  return { flatmap, exec, vm };
+  return { exec, now: moment().format() };
 }
